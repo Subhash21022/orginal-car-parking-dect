@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables (contains secret API keys)
+.env
+
+# Output files / predictions
+roboflow_output_*.jpg
+output_bboxes_*.jpg
+output_bboxes_roboflow.jpg
+
+# OS-specific
+.DS_Store
+Thumbs.db
